@@ -7,7 +7,7 @@ The Yi home application lets you pair devices by having them scan a QR code gene
 Below is an example of a typical generated QR code
 
 ## QR Code
-![](https://i.imgur.com/BpgI5Pg.png)
+<img src="https://i.imgur.com/BpgI5Pg.png" width="200">
 
 This QR code was generated at 2019-02-23 13:24 (UTC).
 
