@@ -35,7 +35,7 @@ Hints for creating home and root files for the specific cameras.
 
 Clone the project to your dev environment
 ```
-git clone git@github.com:densanki/yi-hack-v4.git
+git clone git@github.com:TheCrypt0/yi-hack-v4.git
 ```
 
 Add stock firmware that are needed and place them on folder stock_firmware
