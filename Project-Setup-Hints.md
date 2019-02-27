@@ -7,8 +7,12 @@ Information to collaborate on the project when creating the firmware.
 
 Local Build
 ```
-sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils
+sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl
 ```
+Details about usage
+* upx => Ultimate Packer for eXecutables
+* yui-compressor => is JavaScript minifier 
+
 **Helpful**
 
 Check the yui-compressor link to right java version.
