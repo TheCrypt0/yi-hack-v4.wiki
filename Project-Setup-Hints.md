@@ -10,8 +10,12 @@ Local Build
 sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl
 ```
 Details about usage
-* upx => Ultimate Packer for eXecutables
-* yui-compressor => is JavaScript minifier 
+* upx => Ultimate Packer for eXecutables 
+* yui-compressor => is CSS and JavaScript minifier
+* xmllint => libxml2-utils Formarting XML/HTML
+* autoconf => automatic configure script builder
+* p7zip p7zip-full p7zip-rar => Zip, 7z, Rar Compress
+* mtd-utils => Memory Technology Device Utilities
 
 **Helpful**
 
