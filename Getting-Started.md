@@ -1,8 +1,10 @@
-Below you will find a getting started guide for the Yi-Hackv4 firmware.
+Below you will find a getting started guide for the Yi-hack-v4 firmware.
+
+**NOTE:** *The following method assumes you have already setup your camera using the official Yi app and added it to your WiFi network.*
 
 ## Supported Cameras
 
-Yi-Hackv4 currently supports the following devices:
+Yi-hack-v4 currently supports the following devices:
 
 * Yi Home 17CN / 27US / 47US
 * Yi 1080p Home
@@ -13,7 +15,7 @@ Yi-Hackv4 currently supports the following devices:
 
 ## Firmware Download
 
-Yi-Hackv4 is in the early stages of development and the firmware and associated scripts are only available from supporters of the project while it's being tested.
+Yi-hack-v4 is in the early stages of development and the firmware and associated scripts are only available to supporters of the project while it's being tested.
 
 To become a supporter please visit the projects discord channel, make a donation and let @crypto know. 
 
@@ -33,7 +35,7 @@ root
 │ rootfs_h20
 ```
 
-**NOTE:** *Be sure to make sure the file names are not changed and so not contains any extensions. On macOS get info on the files and make sure 'don't show extension' is disabled.*
+**NOTE:** *Make sure the file names are not changed and do not contains any file extensions. On macOS use 'get info' on the files and make sure 'don't show extension' is disabled.*
 
 ## Flashing the Firmware
 
