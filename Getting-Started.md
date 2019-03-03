@@ -35,13 +35,13 @@ root
 
 **NOTE:** *Be sure to make sure the file names are not changed and so not contains any extensions. On macOS get info on the files and make sure 'don't show extension' is disabled.*
 
-#Flashing the Firmware
+## Flashing the Firmware
 
 Place the prepared SD card back into the camera and power it on.  The orange light on the camera will begin to blink as the firmware is flashed to the camera.  After a short time the camera will start correctly and the blue status light should show (if enabled).
 
 :tada: Congratulations you have now flashed your camera with Yi-Hack-v4.
 
-#Accessing the Flashed Camera
+## Accessing the Flashed Camera
 
 You can obtain the ``camera_ip`` by looking in your routers DHCP table or use an app like Fing on iOS/Android to scan your network.
 
