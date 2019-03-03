@@ -1,3 +1,3 @@
-Content to come.
+Below you will find a number of Freqently Asked Questions with associated answers.
 
-Test
+Content to come.
