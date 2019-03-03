@@ -64,3 +64,11 @@ You should now be able to connect to the camera via any the following methods:
 
 
 **NOTE:** *If you had previously connected the camera to using the official Yi app you should still be able to access the camera as before*.
+
+## Upgrading the Firmware
+
+Coming soon
+
+## Installing VIEWD and RSTPV4
+
+Coming soon
