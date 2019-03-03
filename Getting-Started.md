@@ -1,6 +1,6 @@
 Below you will find a getting started guide for the Yi-Hackv4 firmware.
 
-#Supported Cameras
+## Supported Cameras
 
 Yi-Hackv4 currently supports the following devices:
 
@@ -11,13 +11,13 @@ Yi-Hackv4 currently supports the following devices:
 * Yi 1080p Cloud Dome
 * Yi 1080p Outdoor
 
-#Firmware Download
+## Firmware Download
 
 Yi-Hackv4 is in the early stages of development and the firmware and associated scripts are only available from supporters of the project while it's being tested.
 
 To become a supporter please visit the projects discord channel, make a donation and let @crypto know. 
 
-#Preparing the Firmware
+## Preparing the Firmware
 
 Requirements:
 
