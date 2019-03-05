@@ -67,7 +67,21 @@ You should now be able to connect to the camera via any the following methods:
 
 ## Upgrading the Firmware
 
-Coming soon
+If a new version of the firmware has been released there are currently are a few methods to update the camera.
+
+Method 1. Connect to the camera via ftp and navigate to the following directory:
+
+``/tmp/sd``
+
+Place the expanded files for your camera in this location. Make sure again to check the naming is exactly as downloaded removed any file extension.
+
+Rebooting the camera (either through an ``ssh/telnet`` session) will start the upgrade process.
+
+Method 2. Place the SD into a computer and copy the expanded files into the root directory replacing exiting firmware files. Place back into the camera and reboot (either through an ``ssh/telnet`` session).
+
+**NOTE:** *You cannot update the same version of the firmware due to the checks that are made during the boot process. If you need to reflash the same version you would need to downgrade first then perform the desired upgrade. This may change in the future.*
+
+The upgrade process is likely to change and be added to the Web GUI in the future making the process simpler.
 
 ## Installing VIEWD and RSTPV4
 
