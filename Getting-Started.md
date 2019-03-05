@@ -27,7 +27,7 @@ Requirements:
 2. Micro SD Card and Reader.
 3. One of the above supported cameras.
 
-Format the SD card as ``FAT`` place the firmware for your specific camera in the ``root`` of the SD card like the example below:
+Format the SD card as ``FAT32`` place the firmware for your specific camera in the ``root`` of the SD card like the example below:
 
 ```
 root
@@ -45,7 +45,7 @@ Place the prepared SD card back into the camera and power it on.  The orange lig
 
 ## Accessing the Flashed Camera
 
-You can obtain the ``camera_ip`` by looking in your routers DHCP table or use an app like Fing on iOS/Android to scan your network.
+You can obtain the ``camera_ip`` by  using the Yi app and navigate to Camera Settings > Network Info, looking in your routers DHCP table or use an app like Fing on iOS/Android to scan your network.
 
 You should now be able to connect to the camera via any the following methods:
 
