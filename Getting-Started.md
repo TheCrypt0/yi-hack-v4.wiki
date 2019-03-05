@@ -17,7 +17,7 @@ Yi-hack-v4 currently supports the following devices:
 
 Yi-hack-v4 is in the early stages of development and the firmware and associated scripts are only available to supporters of the project while it's being tested.
 
-To become a supporter please visit the projects [Discord channel](https://discord.gg/upPsFWZ), [make a donation](https://paypal.me/TheCrypt0) and let @crypto know.
+To become a supporter please visit the projects [Discord server](https://discord.gg/upPsFWZ), [make a donation](https://paypal.me/TheCrypt0) and let @crypto know.
 
 ## Preparing the Firmware
 
