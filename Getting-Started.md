@@ -13,6 +13,12 @@ Yi-hack-v4 currently supports the following devices:
 * Yi 1080p Cloud Dome
 * Yi 1080p Outdoor
 
+## Unsupported Cameras 
+
+Yi-Hack-v4 currently doesn’t support the following devices:
+
+* Yi 1080p Home v2
+
 ## Firmware Download
 
 Yi-hack-v4 is in the early stages of development and the firmware and associated scripts are only available to supporters of the project while it's being tested.
