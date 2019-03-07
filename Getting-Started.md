@@ -15,7 +15,7 @@ Yi-hack-v4 currently supports the following devices:
 
 ## Unsupported Cameras 
 
-Yi-Hack-v4 currently doesn’t support the following devices:
+Yi-Hack-v4 currently **doesn’t** support the following devices:
 
 * Yi 1080p Home v2
 
