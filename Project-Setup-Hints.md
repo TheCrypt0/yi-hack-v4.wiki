@@ -7,7 +7,7 @@ Information to collaborate on the project when creating the firmware.
 
 Local Build
 ```
-sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl meson pkg-config
+sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl pkg-config python3 python3-pip ninja-build
 ```
 Details about usage
 * upx => Ultimate Packer for eXecutables 
@@ -16,8 +16,14 @@ Details about usage
 * autoconf => automatic configure script builder
 * p7zip p7zip-full p7zip-rar => Zip, 7z, Rar Compress
 * mtd-utils => Memory Technology Device Utilities
-* meson => Build System
 * pkg-config => Get standard api metadata of software
+* python/ninja-build => Needed for meson
+
+Load newest version of meson over Python3 PIP
+```
+pip3 install --user meson
+```
+* meson => Build System
 
 **Helpful**
 
