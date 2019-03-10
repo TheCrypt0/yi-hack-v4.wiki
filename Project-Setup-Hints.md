@@ -25,6 +25,11 @@ pip3 install meson
 ```
 * meson => Build System
 
+If meson is not usable on console, attach this to your bashrc, because the installed app can't be found
+```
+export PATH="~/.local/bin/:$PATH"
+```
+
 **Helpful**
 
 Check the yui-compressor link to right java version.
