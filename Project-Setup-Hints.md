@@ -25,7 +25,7 @@ pip3 install meson
 ```
 * meson => Build System
 
-If meson is not usable on console, attach this to your bashrc, because the installed app can't be found
+If meson is not usable on console, attach this to your bashrc, because the installed app can't be found. Make this sure for root user because root is used for build.
 ```
 export PATH="~/.local/bin/:$PATH"
 ```
