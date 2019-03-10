@@ -21,7 +21,7 @@ Details about usage
 
 Load newest version of meson over Python3 PIP
 ```
-pip3 install --user meson
+pip3 install meson
 ```
 * meson => Build System
 
