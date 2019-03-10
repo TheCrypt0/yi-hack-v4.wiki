@@ -7,7 +7,7 @@ Information to collaborate on the project when creating the firmware.
 
 Local Build
 ```
-sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl meson
+sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl meson pkg-config
 ```
 Details about usage
 * upx => Ultimate Packer for eXecutables 
@@ -17,6 +17,7 @@ Details about usage
 * p7zip p7zip-full p7zip-rar => Zip, 7z, Rar Compress
 * mtd-utils => Memory Technology Device Utilities
 * meson => Build System
+* pkg-config => Get standard api metadata of software
 
 **Helpful**
 
