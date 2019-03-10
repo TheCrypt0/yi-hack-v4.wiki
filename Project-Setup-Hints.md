@@ -7,7 +7,7 @@ Information to collaborate on the project when creating the firmware.
 
 Local Build
 ```
-sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl pkg-config python3 python3-pip ninja-build
+sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl pkg-config python3 python3-pip
 ```
 Details about usage
 * upx => Ultimate Packer for eXecutables 
@@ -17,13 +17,14 @@ Details about usage
 * p7zip p7zip-full p7zip-rar => Zip, 7z, Rar Compress
 * mtd-utils => Memory Technology Device Utilities
 * pkg-config => Get standard api metadata of software
-* python/ninja-build => Needed for meson
+* python => Needed for meson and ninja
 
 Load newest version of meson over Python3 PIP
 ```
-pip3 install meson
+pip3 install meson ninja
 ```
 * meson => Build System
+* ninja => Small build system with a focus on speed
 
 If meson is not usable on console, attach this to your bashrc, because the installed app can't be found. Make this sure for root user because root is used for build.
 ```
