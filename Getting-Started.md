@@ -95,8 +95,12 @@ The upgrade process is likely to change and be added to the Web GUI in the futur
 ## Installing VIEWD and RSTPV4
 viewd in combination with rtspv4 is used to get a functioning RTSP stream from the camera. This is useful for viewing the camera's stream on VLC or to connect the camera to your own security server as example.
 
-**Notice:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist...*
+**NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts, even just 10 Cents as example are accepted! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
 
-Requirements:
+Required Steps:
 * Join the Discord Server mentioned on the project's main page
-* 
+* Donate any kind of amount (no minimum set): [PayPal](https://paypal.me/TheCrypt0)
+* Mention Crypto on Discord to be a verified Supporter
+* You should then get access to the #supporters channel
+
+**NOTE:** *Please make sure to download the latest firmware pinned in the #supporters and flash it before continuing with *
