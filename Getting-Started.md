@@ -68,6 +68,7 @@ You should now be able to connect to the camera via any the following methods:
 | ------------- | -------------------------- |
 | root          | (none)                     |
 
+**NOTE:** *It is HIGHLY recommended to change this password after connecting when using your camera as a full security camera that's connected for longer periods to your network!* To do so connect via SSH and use `passwd` to change it to a new one. We do not take responsibility for internet-hacked cameras if you don't change this!
 
 **NOTE:** *If you had previously connected the camera to using the official Yi app you should still be able to access the camera as before*.
 
@@ -92,5 +93,10 @@ Power off the camera and place the SD card into a computer and copy the expanded
 The upgrade process is likely to change and be added to the Web GUI in the future making the process simpler.
 
 ## Installing VIEWD and RSTPV4
+viewd in combination with rtspv4 is used to get a functioning RTSP stream from the camera. This is useful for viewing the camera's stream on VLC or to connect the camera to your own security server as example.
 
-Coming soon
+**Notice:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist...*
+
+Requirements:
+* Join the Discord Server mentioned on the project's main page
+* 
