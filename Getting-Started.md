@@ -117,7 +117,9 @@ cd /home/yi-hack-v4/bin
 chmod +x rtspv4
 chmod+x viewd
 ```
-8. Once done you can start viewd via the command `viewd -D`, this will start a daemonized version of viewd with no output
-9. Now use `rtspv4` to start the RTSP server
+8. Run the command `camhash` and send the generated hash to Crypto via DM on Discord
+9. You'll receive a `viewd_xxxxxxxx.lic` file which you have to copy to `/home/yi-hack-v4/etc` in order to continue.
+10. Once done you can start viewd via the command `viewd -D`, this will start a daemonized version of viewd with no output
+11. Now use `rtspv4` to start the RTSP server
 
 You can now use the displayed URL to connect to the camera via VLC or any other software supporting RTSP-Streams!
