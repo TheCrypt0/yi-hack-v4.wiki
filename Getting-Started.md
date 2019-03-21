@@ -128,6 +128,8 @@ You can now use the displayed URL to connect to the camera via VLC or any other 
 If you don't want to connect via SSH to manually start the RTSP stream you can enter one of the below mentioned commands to autostart those programs.
 There are a few different versions you can choose from, one High quality stream and one Low quality stream. Choose the one you think is acceptable for you and then run the commands.
 
+**NOTE:** *Make sure to follow the above mentioned "Installing VIEWD and RSTPV4", else this won't work!*
+
 ### HD STREAM ONLY
 ```
 echo "viewd -S -D --no-lowres" >> /home/yi-hack-v4/script/system.sh
