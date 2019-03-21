@@ -97,7 +97,7 @@ viewd in combination with rtspv4 is used to get a functioning RTSP stream from t
 
 **NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts, even just 10 Cents as example are accepted! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
 
-Required Steps:
+Requirements:
 * Join the Discord Server mentioned on the project's main page
 * Donate any kind of amount (no minimum set): [PayPal](https://paypal.me/TheCrypt0)
 * Mention Crypto on Discord to be a verified Supporter
