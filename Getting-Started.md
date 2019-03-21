@@ -74,7 +74,7 @@ You should now be able to connect to the camera via any the following methods:
 
 ## Upgrading the Firmware
 
-If a newer version of the firmware has been released there are a few methods available to update the camera.
+If a newer version of the firmware has been released there are a few methods available to update the camera. Upgrading your camera will most likely overwrite things like a custom set password or config files, make sure to remember what you've changed to later add those things back! As example the below mentioned autostart of viewd and rtspv4.
 
 ### Method 1.
 Connect to the camera via ftp and navigate to the following directory:
