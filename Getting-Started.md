@@ -123,3 +123,27 @@ chmod+x viewd
 11. Now use `rtspv4` to start the RTSP server
 
 You can now use the displayed URL to connect to the camera via VLC or any other software supporting RTSP-Streams!
+
+## Autostart for VIEWD and RSTPV4
+If you don't want to connect via SSH to manually start the RTSP stream you can enter one of the below mentioned commands to autostart those programs.
+There are a few different versions you can choose from, one High quality stream and one Low quality stream. Choose the one you think is acceptable for you and then run the commands.
+
+### HD STREAM ONLY
+```
+echo "viewd -S -D --no-lowres" >> /home/yi-hack-v4/script/system.sh
+echo "rtspv4 -S -D --no-lowres" >> /home/yi-hack-v4/script/system.sh
+```
+
+### SD STREAM ONLY
+```
+echo "viewd -S -D --no-hires" >> /home/yi-hack-v4/script/system.sh
+echo "rtspv4 -S -D --no-hires" >> /home/yi-hack-v4/script/system.sh
+```
+
+### HD AND SD STREAMS (not recommended)
+```
+echo "viewd -S -D" >> /home/yi-hack-v4/script/system.sh
+echo "rtspv4 -S -D" >> /home/yi-hack-v4/script/system.sh
+```
+
+Once done you should be able to view the RTSP stream after a few seconds when booting up the camera.
