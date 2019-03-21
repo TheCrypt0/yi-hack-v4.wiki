@@ -103,4 +103,21 @@ Required Steps:
 * Mention Crypto on Discord to be a verified Supporter
 * You should then get access to the #supporters channel
 
-**NOTE:** *Please make sure to download the latest firmware pinned in the #supporters and flash it before continuing with *
+**NOTE:** *Please make sure to download the latest firmware pinned in the #supporters channel and flash it before continuing with any further steps!*
+
+1. Download the latest version of viewd and rtspv4 from the Discord #supporters channel (releases should be pinned to the channel)
+2. Extract the archive, you should now have a `bin` folder which needs to be uploaded to the camera
+3. Connect to the camera via FTP (FileZilla, WinSCP, etc.), look above for username/password
+4. Browse to `/home/yi-hack-v4`
+5. Upload the `bin` folder, or upload the files inside `bin` to the already existing `bin` folder
+6. Connect to the camera via SSH (PuttY, WinSCP, etc.)
+7. Run the following commands:
+```
+cd /home/yi-hack-v4/bin
+chmod +x rtspv4
+chmod+x viewd
+```
+8. Once done you can start viewd via the command `viewd -D`, this will start a daemonized version of viewd with no output
+9. Now use `rtspv4` to start the RTSP server
+
+You can now use the displayed URL to connect to the camera via VLC or any other software supporting RTSP-Streams!
