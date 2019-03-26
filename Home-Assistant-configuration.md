@@ -9,7 +9,8 @@ camera:
 Obviously if you are using the sd_stream the correct channel is `/ch0_1.h264`.
 
 
-If you are using `home-assistant` > `0.90.1` we can leverage the brand new [stream:](https://www.home-assistant.io/components/stream/) component, the ffmpeg component is still needed in order to generate an image for our [generic camera](https://www.home-assistant.io/components/camera.generic/) that we get trough a API call.
+If you are using `home-assistant` > `0.90.1` we can leverage the brand new [stream:](https://www.home-assistant.io/components/stream/) component.
+The ffmpeg component is still needed in order to generate a still image for our [generic camera](https://www.home-assistant.io/components/camera.generic/) that we get trough a API call.
 
 enable home-assistant to make API calls to itself
 ```
