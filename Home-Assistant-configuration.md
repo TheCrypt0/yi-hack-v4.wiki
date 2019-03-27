@@ -43,6 +43,7 @@ also make sure you to add the `stream:` component your `configuration.yaml`
 
 a proper MQTT Motion sensor is still in development, but once it's available, assuming you have `mqtt:` already setup, it shoulde as easy as:
 ```
+sensor:
   - platform: mqtt
     state_topic: "home/yihack_v4/motion_sensor"
     name: "yihack_v4_motion_sensor"
