@@ -39,9 +39,9 @@ camera:
 ```
 If you are using `legacy_api_password`, you'll need to add `?api_password=<your_password>` at the end of the `still_image_url`.
 
-also make sure you to add the `stream:` component your `configuration.yaml`
+Also make sure you to add `stream:` component to your `configuration.yaml`
 
-a proper MQTT Motion sensor is still in development, but once it's available, assuming you have `mqtt:` already setup, it shoulde as easy as:
+A proper MQTT Motion sensor is still in development, but once it's available, assuming you have `mqtt:` already setup, it shoulde as easy as:
 ```
 sensor:
   - platform: mqtt
