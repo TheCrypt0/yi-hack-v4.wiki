@@ -1,4 +1,4 @@
-Configuring home-assistant to work with yi-hack-v4 is possible by just enabling the [ffmpeg:](https://www.home-assistant.io/components/ffmpeg/) component in your `configuration.yaml` and setting up the [camera component](https://www.home-assistant.io/components/camera.ffmpeg/):
+Configuring home-assistant to work with yi-hack-v4 is possible by just enabling the [ffmpeg:](https://www.home-assistant.io/components/ffmpeg/) component in your `configuration.yaml` and setting up the [camera.ffmpeg](https://www.home-assistant.io/components/camera.ffmpeg/) component
 ```
 ffmpeg:
 camera:
@@ -10,7 +10,7 @@ Obviously if you are using the sd_stream the correct channel is `/ch0_1.h264`.
 
 
 If you are using `home-assistant` > `0.90.1` we can leverage the brand new [stream:](https://www.home-assistant.io/components/stream/) component.
-The ffmpeg component is still needed in order to generate a still image for our [generic camera](https://www.home-assistant.io/components/camera.generic/) that we get trough a API call.
+The ffmpeg component is still needed in order to generate a still image for our [camera.generic](https://www.home-assistant.io/components/camera.generic/) component that we get trough a API call.
 
 enable home-assistant to make API calls to itself
 ```
