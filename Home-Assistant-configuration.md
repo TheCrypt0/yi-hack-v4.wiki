@@ -10,11 +10,12 @@ Obviously if you are using the sd_stream the correct channel is `/ch0_1.h264`.
 
 
 If you are using `home-assistant` > `0.90.1` we can leverage the brand new [stream:](https://www.home-assistant.io/components/stream/) component.
-The ffmpeg component is still needed in order to generate a still image for our [camera.generic](https://www.home-assistant.io/components/camera.generic/) component that we get trough a API call.
+
+The above `ffmpeg` component is still needed in order to generate a still image for our [camera.generic](https://www.home-assistant.io/components/camera.generic/) component that we get trough a API call.
 
 enable home-assistant to make API calls to itself
 
-**Security Warning:** setting `127.0.0.1` as a trusted network is a potential misconfiguration if you are using docker with a reverse-proxy. 
+**Security Warning:** setting `127.0.0.1/32` as a trusted network is a potential misconfiguration if you are using docker with a reverse-proxy. 
 You can use [legacy_api_password](https://www.home-assistant.io/docs/authentication/providers/#legacy-api-password).
 ```
   auth_providers:
