@@ -115,7 +115,7 @@ Requirements:
 ```
 cd /home/yi-hack-v4/bin
 chmod +x rtspv4
-chmod+x viewd
+chmod +x viewd
 ```
 8. Run the command `camhash` and send the generated hash to Crypto via DM on Discord
 9. You'll receive a `viewd_xxxxxxxx.lic` file which you have to copy to `/home/yi-hack-v4/etc` in order to continue.
