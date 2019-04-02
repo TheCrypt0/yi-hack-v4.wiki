@@ -95,7 +95,7 @@ The upgrade process is likely to change and be added to the Web GUI in the futur
 ## Installing VIEWD and RSTPV4
 viewd in combination with rtspv4 is used to get a functioning RTSP stream from the camera. This is useful for viewing the camera's stream on VLC or to connect the camera to your own security server as example.
 
-**NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts, even just 10 Cents as example are accepted! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
+**NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
 
 Requirements:
 * Join the Discord Server mentioned on the project's main page
@@ -117,7 +117,14 @@ cd /home/yi-hack-v4/bin
 chmod +x rtspv4
 chmod +x viewd
 ```
-8. Run the command `camhash` and send the generated hash to Crypto via DM on Discord
+8. Run the command `camhash` and send the generated hash (among with your username and mail address) to Crypto via DM on Discord.
+
+Example:
+```
+Hash:     5f41e07a31a340d88ee02f60d3b50d8dbb1f322c4a90cc6b24206b9ee8800efc
+Username: MyCrazyUsername
+Mail:     mail@example.com
+```
 9. You'll receive a `viewd_xxxxxxxx.lic` file which you have to copy to `/home/yi-hack-v4/etc` in order to continue.
 10. Once done you can start viewd via the command `viewd -D`, this will start a daemonized version of viewd with no output
 11. Now use `rtspv4` to start the RTSP server
