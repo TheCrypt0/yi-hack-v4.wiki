@@ -13,7 +13,7 @@ Also make sure you to add `stream:` component to your `configuration.yaml`
 
 Once done, you can easily add your camera to your LoveLace config using a `picture-entity` card:
 ```
-name: Doorbell
+name: Yi Hack v4
 type: picture-entity
 entity: camera.yi_hack_v4
 ```
