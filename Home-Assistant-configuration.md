@@ -18,10 +18,13 @@ type: picture-entity
 entity: camera.yi_hack_v4
 ```
 
-A proper MQTT Motion sensor is still in development, but once it's available, assuming you have `mqtt:` already setup, it shoulde as easy as:
+A proper MQTT Motion sensor is still in development, but once it's available, assuming you have `mqtt:` already setup, it should be as easy as:
 ```
-sensor:
+binary_sensor:
   - platform: mqtt
-    state_topic: "home/yihack_v4/motion_sensor"
+    state_topic: "yicam/motion_sensor"
     name: "yihack_v4_motion_sensor"
+    payload_on: "motion_start"
+    payload_off: "motion_stop"
+    device_class: motion
 ```
