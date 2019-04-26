@@ -1,3 +1,4 @@
+
 ## Installing VIEWD and RSTPV4
 Viewd in combination with rtspv4 is used to get a functioning RTSP stream from the camera. This is useful for viewing the camera's stream on VLC or to connect the camera to your own security server as example.
 
@@ -17,7 +18,7 @@ Viewd in combination with rtspv4 is used to get a functioning RTSP stream from t
 5. Upload the `bin` folder, or upload the files inside `bin` to the already existing `bin` folder
 6. Connect to the camera via SSH (PuttY, WinSCP, etc.)
 7. Run the following commands:
-```
+```shell
 cd /home/yi-hack-v4/bin
 chmod +x rtspv4
 chmod +x viewd
@@ -27,8 +28,18 @@ chmod +x viewd
 10. Once done you can start viewd via the command `viewd -D`, this will start a daemonized version of viewd with no output
 11. Now use `rtspv4` to start the RTSP server
 
-You can now use the displayed URL to connect to the camera via VLC or any other software supporting RTSP-Streams!
+You can now use the displayed URL to connect to the camera via VLC or any other software supporting RTSP-Streams:
+* In VLC, go to Media > Open Network Stream (ctrl+N) and insert in the URL.
 
+e.g. for low resolution streams: `rtsp://192.168.0.159/ch0_1.h264`
+
+e.g. for high resolution streams: `rtsp://192.168.0.159/ch0_0.h264`
+
+* mpv and ffplay are nice options as well:
+
+`mpv rtsp://192.168.0.159/ch0_1.h264` or
+
+`ffplay rtsp://192.168.0.159/ch0_1.h264`
 ## Autostart for VIEWD and RSTPV4
 If you don't want to connect via SSH to manually start the RTSP stream you can enter one of the below mentioned commands to autostart those programs.
 There are a few different versions you can choose from, one High quality stream and one Low quality stream. Choose the one you think is acceptable for you and then run the commands.
@@ -36,19 +47,19 @@ There are a few different versions you can choose from, one High quality stream 
 **NOTE:** *Make sure to follow the above mentioned "Installing VIEWD and RSTPV4", else this won't work!*
 
 ### HD STREAM ONLY
-```
+```shell
 echo "viewd -S -D --no-lowres" >> /home/yi-hack-v4/script/system.sh
 echo "rtspv4 -S -D --no-lowres" >> /home/yi-hack-v4/script/system.sh
 ```
 
 ### SD STREAM ONLY
-```
+```shell
 echo "viewd -S -D --no-hires" >> /home/yi-hack-v4/script/system.sh
 echo "rtspv4 -S -D --no-hires" >> /home/yi-hack-v4/script/system.sh
 ```
 
 ### HD AND SD STREAMS (not recommended)
-```
+```shell
 echo "viewd -S -D" >> /home/yi-hack-v4/script/system.sh
 echo "rtspv4 -S -D" >> /home/yi-hack-v4/script/system.sh
 ```
