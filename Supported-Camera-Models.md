@@ -6,6 +6,7 @@
 | Yes | Yi Home 27US |  |
 | Yes | Yi Home 47CN | Region locked camera |
 | Yes | Yi Dome 720p | Generic Yi Dome 720p |
+| Yes | Yi Dome 1080p | Generic Yi Dome 1080p |
 | Yes | Yi Home 1080p | Generic Yi Home 1080p |
 | Not yet | Yi Home 1080p V2 | Version 2 of the generic 1080p version (uses the Ambarella S2LM chipset) |
 | Yes | Yi Cloud Dome 1080p | The new Yi Cloud Dome with Ethernet connector |
