@@ -11,3 +11,4 @@
 | Yes | Yi Cloud Dome 1080p | The new Yi Cloud Dome with Ethernet connector |
 | Not yet | Yi Home 1080p 4FCN |  |
 | Yes | Yi Outdoor |  |
+| Not yet | Xiaomi Smart AI 1080p 04CF |Has the Mijia logo instead of YI's|
