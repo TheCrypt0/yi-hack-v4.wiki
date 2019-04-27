@@ -2,6 +2,7 @@
 |-----------|-------|-------------|
 | Not yet | Yi Home 12CN | Very old model of the Yi Home camera (NOT SURE: uses a slightly different chipset) |
 | Not yet | Yi Home 21CN | Old model of the Yi Home (uses a slightly different chipset V100 instead of V200) |
+| Not yet | Yi Home 22US | Yi Home 720p |
 | Yes | Yi Home 17CN | Region locked camera |
 | Yes | Yi Home 27US |  |
 | Yes | Yi Home 47CN | Region locked camera |
