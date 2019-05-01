@@ -140,5 +140,5 @@ public static string DecodeBase64SSID(string plainText)
 
 The creation of a custom QR code can be done using http://qrcode.azurewebsites.net/ or similar and using above functions to create an image based on the RAW data of 
 ```
-b=00000001&s=<b>BASE_64_ENCODED_SSID</B>&p=<B>BASE_64_AND_XOR_WIFI_PASSWORD</B>
+b=00000001&s=BASE_64_ENCODED_SSID&p=BASE_64_AND_XOR_WIFI_PASSWORD
 ```
