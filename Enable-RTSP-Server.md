@@ -26,7 +26,7 @@ chmod +x viewd
 8. Run the command `camhash` and send the generated hash (among with your username and mail address) via this form [License Request for viewd](https://forms.gle/3WEwapApJPStYVct5).
 9. You'll receive a `viewd_xxxxxxxx.lic` file which you have to copy to `/home/yi-hack-v4/etc` in order to continue.
 * On Linux/Mac, you can use [scp](https://linux.die.net/man/1/scp) to upload the files. e.g. `scp viewd_xxxxxxxx.lic root@192.168.1.150:/home/yi-hack-v4/bin`
-10. Once done you can start viewd via the command `viewd -D`, this will start a daemonized version of viewd with no output
+10. Once done you can start viewd via the command `viewd &`, this will start a daemonized version of viewd.
 11. Now use `rtspv4` to start the RTSP server
 
 You can now use the displayed URL to connect to the camera via VLC or any other software supporting RTSP-Streams:
