@@ -14,3 +14,4 @@
 | Not yet | Yi Home 1080p 4FCN |  |
 | Yes | Yi Outdoor |  |
 | Not yet | Xiaomi Smart AI 1080p 04CF |Has the Mijia logo instead of YI's|
+| Work in progress | Yi Home 1080p 6FUS | Has a MSTAR SoC |
