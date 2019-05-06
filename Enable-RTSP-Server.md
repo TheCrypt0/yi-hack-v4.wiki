@@ -1,14 +1,26 @@
+## Installing VIEWD and RSTPv4
+Viewd in combination with rtspv4 is used to get a functioning RTSP stream from the camera. This is useful for viewing the camera's stream on VLC or to connect the camera to your own security server, for example.
 
-## Installing VIEWD and RSTPV4
-Viewd in combination with rtspv4 is used to get a functioning RTSP stream from the camera. This is useful for viewing the camera's stream on VLC or to connect the camera to your own security server as example.
+**NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, for example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
 
-**NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, as example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
-
-#### Preparation:
+### Preparation:
 1. Join the [Discord Server](https://discord.gg/upPsFWZ).
 2. Go to the channel `#donate` and type "donate".
-3. Receive a link with your personal page to become a Supporter.
-4. Have access to the #supporters channel.
+3. The Donate Bot will generate a link with your personal page to become a Supporter.
+4. Get access to the #supporters channel.
+
+#### Steps:
+1. Open a browser and connect to the camera's web interface.
+2. Click on the "RTSP" section to get the "camhash".
+3. Request a license by sending the *camhash* via this form: [License Request for viewd](https://forms.gle/3WEwapApJPStYVct5).
+4. Download the latest version of viewd and rtspv4 from the Discord #supporters channel (releases are pinned to the channel). It should be named `rtspv4__vX.X.X.7z` (with numbers instead of "X").
+5. Upload both files via the camera's web interface.
+
+Once done, the RTSP configuration will come up and after a reboot you will be able to view the stream.
+
+---
+
+### Old Method (Firmware v0.1.1 or older):
 
 #### Steps:
 1. Download the latest version of viewd and rtspv4 from the Discord #supporters channel (releases should be pinned to the channel)
@@ -66,3 +78,4 @@ echo "rtspv4 -S -D" >> /home/yi-hack-v4/script/system.sh
 ```
 
 Once done you should be able to view the RTSP stream after a few seconds when booting up the camera.
+***
