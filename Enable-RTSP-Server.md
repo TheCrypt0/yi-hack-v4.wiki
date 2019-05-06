@@ -53,7 +53,7 @@ e.g. for high resolution streams: `rtsp://192.168.0.159/ch0_0.h264`
 `mpv rtsp://192.168.0.159/ch0_1.h264` or
 
 `ffplay rtsp://192.168.0.159/ch0_1.h264`
-## Autostart for VIEWD and RSTPV4
+#### Autostart for VIEWD and RSTPV4
 If you don't want to connect via SSH to manually start the RTSP stream you can enter one of the below mentioned commands to autostart those programs.
 There are a few different versions you can choose from, one High quality stream and one Low quality stream. Choose the one you think is acceptable for you and then run the commands.
 
