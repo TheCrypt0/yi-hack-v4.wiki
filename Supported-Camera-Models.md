@@ -7,9 +7,13 @@
 | **Yi Home 720p** | 27US | **Yes** |   |
 | **Yi Home 720p** | 47CN | **Yes** | Region locked camera |
 |||||
-| **Yi Dome 720p** | | **Yes** | Yi Dome 720p | Generic Yi Dome 720p |
+| **Yi Dome 720p** | | **Yes** | Generic Yi Dome 720p |
+| **Yi Dome 720p** | 43US | **Yes** | Yi Dome 720p (white) |
+| **Yi Dome 720p** | 63US | **Yes** | Yi Dome 720p (white) |
 |||||
 | **Yi Dome 1080p** | | **Yes** | Generic Yi Dome 1080p |
+| **Yi Dome 1080p** | 45US | **Yes** | Generic Yi Dome 1080p (black) |
+| **Yi Dome 1080p** | 65US | **Yes** | Generic Yi Dome 1080p (white) |
 |||||
 | **Yi Home 1080p (version 1)** | | **Yes** | Generic Yi Home 1080p |
 | **Yi Home 1080p (version 1)** | 4FCN | No |   |
