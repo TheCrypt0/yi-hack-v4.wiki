@@ -1,3 +1,5 @@
+Support for the new 5FCN, 5FUS, 6FUS cameras (based on a different chipset) and older cameras is on the to-do list.
+
 | Model | Variant | Supported? | Notes |
 |-------|---------|------------|-------|
 | **Yi Home 720p** | 12CN | No | Very old model of the Yi Home camera (_might use a slightly different chipset_) |
