@@ -12,7 +12,7 @@ Viewd in combination with rtspv4 is used to get a functioning RTSP stream from t
 #### Steps:
 1. Open a browser and connect to the camera's web interface.
 2. Click on the "RTSP" section to get the "camhash".
-3. Request a license by sending the *camhash* via this form: [License Request for viewd](https://forms.gle/3WEwapApJPStYVct5).
+3. Request a license by sending the *camhash* via this form: [License Request for viewd](https://forms.gle/3WEwapApJPStYVct5). (If you already have a license for an older version you can skip this step and use it).
 4. Download the latest version of viewd and rtspv4 from the Discord #supporters channel (releases are pinned to the channel). It should be named `rtspv4__vX.X.X.7z` (with numbers instead of "X").
 5. Upload both files via the camera's web interface.
 
