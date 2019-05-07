@@ -142,3 +142,4 @@ The creation of a custom QR code can be done using http://qrcode.azurewebsites.n
 ```
 b=00000001&s=BASE_64_ENCODED_SSID&p=BASE_64_AND_XOR_WIFI_PASSWORD
 ```
+Or you could use this pre-made generator for Yi Cameras: https://yi.kushan.biz/
