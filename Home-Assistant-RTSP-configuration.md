@@ -21,7 +21,7 @@ entity: camera.yi_hack_v4
 ```
 **MQTT Motion Sensor:**
 
-Configure your broker and authentication in the webUI under Configuration > MQTT.
+Configure your broker and authentication in the webUI under Configuration > MQTT.  
 Assuming you have `mqtt:` already setup, it should be as easy as:
 ```
 binary_sensor:
