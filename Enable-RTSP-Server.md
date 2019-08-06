@@ -3,20 +3,16 @@ Viewd in combination with rtspv4 is used to get a functioning RTSP stream from t
 
 **NOTE:** *viewd is currently closed source donationware and can't be compiled. This is mostly to prevent others from monetizing this function, for example Chinese sellers selling pre-hacked cameras and such. Sadly those exist... Keep in mind that you don't have to donate insane amounts! A single year of Yi-Cloud subscription already costs ~40$, to put things into perspective.*
 
-### Preparation:
+### Steps:
 1. Join the [Discord Server](https://discord.gg/upPsFWZ).
 2. Go to the channel `#donate` and type "donate".
-3. The Donate Bot will generate a link with your personal page to become a Supporter.
-4. Get access to the #supporters channel.
-
-#### Steps:
-1. Open a browser and connect to the camera's web interface.
-2. Click on the "RTSP" section to get the "camhash".
-3. Request a license by sending the *camhash* via this form: [License Request for viewd](https://forms.gle/3WEwapApJPStYVct5). (**NOTE**: If you already have a license for an older version you can skip this step and use it).
-4. Download the latest version of the RTSPv4 pack from the Discord #supporters channel (releases are pinned to the channel). It should be named `rtspv4__vX.X.X.7z` (with numbers instead of "X").
-5. Upload both files via the camera's web interface.
+3. The Bot will provide a link where you can become a Supporter and receive your license(s). (**NOTE**: you will need the "camhash" from the "RTSP" section in the camera's web interface.)
+4. Once the form is complete you will get access to the #supporters channel.
+5. Download the latest version of the RTSPv4 pack from the Discord #supporters channel (releases are pinned to the channel). It should be named `rtspv4__vX.X.X.7z` (with numbers instead of "X").
+6. Upload both files via the camera's web interface.
 
 Once done, the RTSP configuration will come up and after a reboot you will be able to view the stream.
+
 
 ---
 
