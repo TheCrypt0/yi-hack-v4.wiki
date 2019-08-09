@@ -28,7 +28,8 @@ You should be sure to remove any references to the Yi platform as these will tak
  #    password: 
  #     path: /home/camera/feed
  #    path: /tmp/sd/record
- #    ffmpeg_arguments: '-vf scale=800:450'```
+ #    ffmpeg_arguments: '-vf scale=800:450'
+```
 
 Some users on manual installs may see the following error in their logs after restarting:
 
