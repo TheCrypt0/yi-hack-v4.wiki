@@ -19,14 +19,16 @@ name: Yi Hack v4
 type: picture-entity
 entity: camera.yi_hack_v4
 ```
+
 **Troubleshooting:**
-You should be sure to remove any references to the Yi platform as these will take up additional resources tryin to grab the video files via FTP. eg:
+
+You should be sure to remove any references to the Yi platform as these will take up additional resources trying to grab the video files via FTP. eg:
 
 ```#  - platform: yi
  #    name: Garage YiCam
  #    host: 
  #    password: 
- #     path: /home/camera/feed
+ #    path: /home/camera/feed
  #    path: /tmp/sd/record
  #    ffmpeg_arguments: '-vf scale=800:450'
 ```
