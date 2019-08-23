@@ -33,7 +33,7 @@ Requirements:
 2. Micro SD Card and Reader.
 3. One of the above supported cameras.
 
-Format the SD card as ``FAT32`` place the firmware for your specific camera in the ``root`` of the SD card like the example below:
+Format the SD card as ``FAT32`` place the firmware for your specific camera in the ``root`` being the name of the SD card like the example below:
 
 ```
 root
