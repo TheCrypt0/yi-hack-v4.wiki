@@ -87,7 +87,7 @@ Make sure the folders of each extracted firmware is linked to the sysroot folder
 
 Compile firmwares
 ```
-sudo ./scripts/compile.sh
+./scripts/compile.sh
 ```
 Make sure there is no compile or dependency error.
 
