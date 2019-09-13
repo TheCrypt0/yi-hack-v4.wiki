@@ -16,11 +16,11 @@ Support for the new 5FCN, 5FUS, 6FUS cameras (based on a different chipset) and 
 | **Yi Dome 1080p** | Generic | **Yes** |  |
 | **Yi Dome 1080p** | 45US | **Yes** | Black version |
 | **Yi Dome 1080p** | 65US | **Yes** | White version |
+| **Yi Dome 1080p** | 6FUS | **Work in progress** | Has a MSTAR SoC |  
 |||||
 | **Yi Home 1080p (version 1)** | Generic | **Yes** |  |
 | **Yi Home 1080p (version 1)** | 4FCN | No |  |
 | **Yi Home 1080p (version 2)** |  | No | Uses the Ambarella S2LM chipset |
-| **Yi Home 1080p** | 6FUS | **Work in progress** | Has a MSTAR SoC |
 |||||
 | **Yi Cloud Dome 1080p** |  | **Yes** | The new Yi Cloud Dome with Ethernet connector |
 |||||
