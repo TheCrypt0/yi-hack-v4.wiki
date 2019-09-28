@@ -16,7 +16,7 @@ Support for the new 5FCN, 5FUS, 6FUS cameras (based on a different chipset) and 
 | **Yi Dome 1080p** | Generic | **Yes** |  |
 | **Yi Dome 1080p** | 45US | **Yes** | Black version |
 | **Yi Dome 1080p** | 65US | **Yes** | White version |
-| **Yi Dome 1080p** | 6FUS | **Work in progress** | Has a MSTAR SoC |  
+| **Yi Dome 1080p** | 6FUS | **Work in progress, [alternative hack avaliable](https://github.com/roleoroleo/yi-hack-6FUS_4.5.0)** | Has a MSTAR SoC |  
 |||||
 | **Yi Home 1080p (version 1)** | Generic | **Yes** |  |
 | **Yi Home 1080p (version 1)** | 4FCN | No |  |
