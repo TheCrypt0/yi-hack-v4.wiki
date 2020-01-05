@@ -19,6 +19,7 @@ Support for the new 5FCN, 5FUS, 6FUS cameras (based on a different chipset) and 
 | **Yi Dome 1080p** | 6FUS | **Work in progress, [alternative hack available](https://github.com/roleoroleo/yi-hack-6FUS_4.5.0)** | Has a MSTAR SoC |  
 | **Yi Dome 1080p** | 15US | No |  
 |||||
+| **Yi Home 1080p** | 48US | Yes |  |
 | **Yi Home 1080p (version 1)** | Generic | **Yes** |  |
 | **Yi Home 1080p (version 1)** | 4FCN | No |  |
 | **Yi Home 1080p (version 2)** |  | No | Uses the Ambarella S2LM chipset |
