@@ -36,6 +36,9 @@ ssh -i /mnt/HD_a2/root/.ssh/key tp@10.12.11.2
 
 30 * * * * script/file_upload.sh
 ```
+注意这里需要自行启动crond任务,脚本里面的不生效
+
+
 ```script/file_upload.sh``` 内容
 ```
 
@@ -111,7 +114,7 @@ drwxr-xr-x    2 root     root         32768 Oct  5 12:00 2020Y10M05D19H
 
 任务队列
 
-每小时的50分钟市话开启上传任务 ，直接调用即可。bypy是增量上传，自己会对比hash值，skip过重复文件
+每小时的50分钟时开启上传任务 ，直接调用即可。bypy是增量上传，自己会对比hash值，skip过重复文件
 ```
 50 * * * *  /usr/bin/python /usr/local/bin/bypy upload /root/yi-test/tmp/sd/record/ record/  > /dev/null 2>&1
 ```
@@ -129,5 +132,3 @@ bypy upload /root/yi-test/tmp/sd/record/ record/  > /dev/null 2>&1
 ```
 20 */3 * * * python  /me/algo-esp/task/upload.py delete
 ```
-
-
